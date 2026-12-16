@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 385" width="910" height="385">
+<title>March verification after skipping defective spare 16</title>
+<rect width="910" height="385" rx="12" fill="#102438"/>
+<text x="26" y="38" text-anchor="start" font-family="monospace" font-size="23" fill="#eef6ff">SRAM repair   /   Logical row 2 uses spare 17</text>
+<text x="26" y="67" text-anchor="start" font-family="monospace" font-size="14" fill="#75e0c6">Verification pass  ·  16 × 8 array  ·  spare 16 excluded  ·  sampled before rising edges</text>
+<path d="M174 86V334" stroke="#38546b"/>
+<text x="206" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">289</text>
+<text x="206" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">0</text>
+<text x="206" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">0</text>
+<text x="206" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">check</text>
+<path d="M238 86V334" stroke="#38546b"/>
+<text x="270" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">290</text>
+<text x="270" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">0</text>
+<text x="270" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">0</text>
+<text x="270" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">W1</text>
+<path d="M302 86V334" stroke="#38546b"/>
+<text x="334" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">291</text>
+<text x="334" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">1</text>
+<text x="334" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">1</text>
+<text x="334" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">R0</text>
+<path d="M366 86V334" stroke="#38546b"/>
+<text x="398" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">292</text>
+<text x="398" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">1</text>
+<text x="398" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">1</text>
+<text x="398" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">check</text>
+<path d="M430 86V334" stroke="#38546b"/>
+<text x="462" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">293</text>
+<text x="462" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">1</text>
+<text x="462" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">1</text>
+<text x="462" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">W1</text>
+<rect x="494" y="86" width="64" height="248" fill="#1c4353"/>
+<path d="M494 86V334" stroke="#38546b"/>
+<text x="526" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">294</text>
+<text x="526" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">2</text>
+<text x="526" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">17</text>
+<text x="526" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">R0</text>
+<rect x="558" y="86" width="64" height="248" fill="#1c4353"/>
+<path d="M558 86V334" stroke="#38546b"/>
+<text x="590" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">295</text>
+<text x="590" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">2</text>
+<text x="590" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">17</text>
+<text x="590" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">check</text>
+<rect x="622" y="86" width="64" height="248" fill="#1c4353"/>
+<path d="M622 86V334" stroke="#38546b"/>
+<text x="654" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">296</text>
+<text x="654" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">2</text>
+<text x="654" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">17</text>
+<text x="654" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">W1</text>
+<path d="M686 86V334" stroke="#38546b"/>
+<text x="718" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">297</text>
+<text x="718" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">3</text>
+<text x="718" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">3</text>
+<text x="718" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">R0</text>
+<path d="M750 86V334" stroke="#38546b"/>
+<text x="782" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">298</text>
+<text x="782" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">3</text>
+<text x="782" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">3</text>
+<text x="782" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">check</text>
+<path d="M814 86V334" stroke="#38546b"/>
+<text x="846" y="108" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">299</text>
+<text x="846" y="244" text-anchor="middle" font-family="monospace" font-size="16" fill="#eef6ff">3</text>
+<text x="846" y="284" text-anchor="middle" font-family="monospace" font-size="16" fill="#75e0c6">3</text>
+<text x="846" y="323" text-anchor="middle" font-family="monospace" font-size="14" fill="#c1d6e8">W1</text>
+<text x="26" y="108" text-anchor="start" font-family="monospace" font-size="16" fill="#eef6ff">cycle</text>
+<text x="26" y="152" text-anchor="start" font-family="monospace" font-size="16" fill="#eef6ff">en</text>
+<path d="M174 163 h64 V138 h64 V138 h64 V163 h64 V138 h64 V138 h64 V163 h64 V138 h64 V138 h64 V163 h64 V138 h64" stroke="#75e0c6" stroke-width="2.5" fill="none"/>
+<text x="26" y="198" text-anchor="start" font-family="monospace" font-size="16" fill="#eef6ff">we</text>
+<path d="M174 209 h64 V184 h64 V209 h64 V209 h64 V184 h64 V209 h64 V209 h64 V184 h64 V209 h64 V209 h64 V184 h64" stroke="#75e0c6" stroke-width="2.5" fill="none"/>
+<text x="26" y="244" text-anchor="start" font-family="monospace" font-size="16" fill="#eef6ff">logical</text>
+<text x="26" y="284" text-anchor="start" font-family="monospace" font-size="16" fill="#eef6ff">physical</text>
+<text x="26" y="323" text-anchor="start" font-family="monospace" font-size="16" fill="#eef6ff">operation</text>
+<text x="26" y="363" text-anchor="start" font-family="monospace" font-size="14" fill="#bdcede">R0 = read zero    W1 = write ones    check = compare the previous synchronous read</text>
+</svg>

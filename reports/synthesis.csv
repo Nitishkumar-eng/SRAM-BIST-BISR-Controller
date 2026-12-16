@@ -1,0 +1,4 @@
+spares,logical_words,bits,generic_cells,flip_flops,muxes
+1,256,32,533,83,103
+2,256,32,640,103,121
+4,256,32,850,141,157

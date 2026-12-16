@@ -1,0 +1,31 @@
+name: SRAM test and repair
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  campaign:
+    runs-on: ubuntu-latest
+    container: debian:trixie-slim
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          apt-get update
+          apt-get install -y --no-install-recommends make python3 iverilog yosys=0.52-2
+          make check
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sram-results
+          path: |
+            build/*.vcd
+            build/*.log
+            build/*.csv
+            build/*.txt
+            build/*.svg
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install verilator==5.48.0
+      - run: make lint

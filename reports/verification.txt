@@ -1,0 +1,15 @@
+PASS clean 16x8 spares=2 cycles=512
+PASS fault class 0 detected=144 primary repaired=128 spare excluded=16
+PASS fault class 1 detected=144 primary repaired=128 spare excluded=16
+PASS fault class 2 detected=144 primary repaired=128 spare excluded=16
+PASS fault class 3 detected=144 primary repaired=128 spare excluded=16
+PASS two-row combinations=120
+PASS bad first spare, row 2 redirected to 17 cycles=513
+PASS deduplication, exhaustion, residual fault, coupling, alias, restart
+PASS total completed tests=705
+PASS clean 8x8 spares=1 cycles=257
+PASS last-row repair cycles=258
+PASS clean 32x16 spares=4 cycles=1022
+PASS last-row repair cycles=1023
+PASS clean 256x32 spares=2 cycles=7712
+PASS last-row repair cycles=7713
