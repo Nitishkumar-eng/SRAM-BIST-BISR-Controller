@@ -1,6 +1,9 @@
-# SRAM built-in self-test and repair
+# ![SRAM built-in self-test and repair · 512 / 512 single faults repaired](docs/overview.svg)
 
-[![SRAM verification](https://github.com/Nitishkumar-eng/SRAM-BIST-BISR-Controller/actions/workflows/verify.yml/badge.svg)](https://github.com/Nitishkumar-eng/SRAM-BIST-BISR-Controller/actions/workflows/verify.yml) [![MIT](https://img.shields.io/badge/license-MIT-247778)](LICENSE)
+[![SRAM verification](https://github.com/Nitishkumar-eng/SRAM-BIST-BISR-Controller/actions/workflows/verify.yml/badge.svg)](https://github.com/Nitishkumar-eng/SRAM-BIST-BISR-Controller/actions/workflows/verify.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+
+**[Follow a repair when the first spare fails](reports/repair.svg)**  
+[Architecture](#architecture) · [Run locally](#reproduce) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
 
 A SystemVerilog controller tests a synchronous SRAM, identifies failing rows, assigns healthy spares and repeats the test through the same address translation used by the host. The default configuration exposes **256 × 32 bits** backed by 258 physical words. Each word represents one independently replaceable row.
 
